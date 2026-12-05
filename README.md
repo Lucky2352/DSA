@@ -243,6 +243,7 @@ Each folder contains the Java solution file for that specific problem, along wit
 | 3811 | Reverse Degree Of A String | [`3811-reverse-degree-of-a-string`](./3811-reverse-degree-of-a-string) |
 | 3823 | Count Islands With Total Value Divisible By K | [`3823-count-islands-with-total-value-divisible-by-k`](./3823-count-islands-with-total-value-divisible-by-k) |
 | 3847 | Minimum Swaps To Sort By Digit Sum | [`3847-minimum-swaps-to-sort-by-digit-sum`](./3847-minimum-swaps-to-sort-by-digit-sum) |
+| 3860 | Resulting String After Adjacent Removals | [`3860-resulting-string-after-adjacent-removals`](./3860-resulting-string-after-adjacent-removals) |
 | 3869 | Smallest Index With Digit Sum Equal To Index | [`3869-smallest-index-with-digit-sum-equal-to-index`](./3869-smallest-index-with-digit-sum-equal-to-index) |
 | 3918 | Check Divisibility By Digit Sum And Product | [`3918-check-divisibility-by-digit-sum-and-product`](./3918-check-divisibility-by-digit-sum-and-product) |
 | 3938 | Twisted Mirror Path Count | [`3938-twisted-mirror-path-count`](./3938-twisted-mirror-path-count) |
