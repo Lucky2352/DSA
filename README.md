@@ -217,6 +217,7 @@ Each folder contains the Java solution file for that specific problem, along wit
 | 2000 | Minimum Speed To Arrive On Time | [`2000-minimum-speed-to-arrive-on-time`](./2000-minimum-speed-to-arrive-on-time) |
 | 2039 | Sum Game | [`2039-sum-game`](./2039-sum-game) |
 | 2050 | Count Good Numbers | [`2050-count-good-numbers`](./2050-count-good-numbers) |
+| 2093 | Check If String Is A Prefix Of Array | [`2093-check-if-string-is-a-prefix-of-array`](./2093-check-if-string-is-a-prefix-of-array) |
 | 2121 | Find If Path Exists In Graph | [`2121-find-if-path-exists-in-graph`](./2121-find-if-path-exists-in-graph) |
 | 2188 | Minimized Maximum Of Products Distributed To Any Store | [`2188-minimized-maximum-of-products-distributed-to-any-store`](./2188-minimized-maximum-of-products-distributed-to-any-store) |
 | 2193 | Count Fertile Pyramids In A Land | [`2193-count-fertile-pyramids-in-a-land`](./2193-count-fertile-pyramids-in-a-land) |
