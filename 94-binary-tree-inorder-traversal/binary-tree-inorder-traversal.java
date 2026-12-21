@@ -15,8 +15,7 @@
  */
 class Solution {
     public static List<Integer> traverse(TreeNode root,List<Integer> res) {
-
-        if (root == null) {
+        if(root == null){
             return res;
         }
         traverse(root.left,res);
