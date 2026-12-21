@@ -68,6 +68,7 @@ Each folder contains the Java solution file for that specific problem, along wit
 | 131 | Palindrome Partitioning | [`131-palindrome-partitioning`](./131-palindrome-partitioning) |
 | 137 | Single Number Ii | [`137-single-number-ii`](./137-single-number-ii) |
 | 138 | Copy List With Random Pointer | [`138-copy-list-with-random-pointer`](./138-copy-list-with-random-pointer) |
+| 145 | Binary Tree Postorder Traversal | [`145-binary-tree-postorder-traversal`](./145-binary-tree-postorder-traversal) |
 | 151 | Reverse Words In A String | [`151-reverse-words-in-a-string`](./151-reverse-words-in-a-string) |
 | 154 | Find Minimum In Rotated Sorted Array Ii | [`154-find-minimum-in-rotated-sorted-array-ii`](./154-find-minimum-in-rotated-sorted-array-ii) |
 | 165 | Compare Version Numbers | [`165-compare-version-numbers`](./165-compare-version-numbers) |
