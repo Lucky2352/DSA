@@ -32,12 +32,8 @@ class Solution {
                     q.offer(temp.right);
                 }
             }
-            adj.add(new ArrayList<>(list));
+            adj.add(0,new ArrayList<>(list));
         }
-        List<List<Integer>> ans = new ArrayList<>();
-        for(int i = adj.size() - 1;i>= 0;i--){
-            ans.add(new ArrayList<>(adj.get(i)));
-        }
-        return ans;
+        return adj;
     }
 }
