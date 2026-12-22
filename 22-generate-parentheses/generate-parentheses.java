@@ -1,23 +1,20 @@
 class Solution {
-    List<String> list = new ArrayList<>();
-    void generate(int i,int n,String s,int open,int close){
-        if(i == 2*n){
-            if(open == n){
-                list.add(s);
-                return;
-            }
+    List<String> ans;
+    void recursion(int open,int  close,String s,int n){
+        if(s.length() == 2*n){
+            ans.add(s);
             return;
         }
         if(open < n){
-            generate(i+1,n,s + '(',open + 1,close);
+            recursion(open + 1,close,s + "(",n);
         }
         if(close < open){
-            generate(i+1,n,s + ')',open,close + 1);
+            recursion(open,close + 1,s + ")",n);
         }
     }
-
     public List<String> generateParenthesis(int n) {
-        generate(0,n,"",0,0);
-        return list;
+        ans = new ArrayList<>();
+        recursion(0,0,"",n);
+        return ans;
     }
 }
