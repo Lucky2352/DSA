@@ -1,26 +1,24 @@
 class Solution {
-    public static void recursion(int[] nums, int i, List<List<Integer>> ans) {
-        if (i == nums.length) {
-            List<Integer> list = new ArrayList<>();
-            for (int x : nums) {
-                list.add(x);
-            }
-            ans.add(list);
+    List<List<Integer>> ans;
+    void recursion(int[] nums,List<Integer> list,boolean visited[]){
+        if(list.size() == nums.length){
+            ans.add(new ArrayList<>(list));
             return;
         }
-        for (int j = i; j < nums.length; j++) {
-            int temp = nums[i];
-            nums[i] = nums[j];
-            nums[j] = temp;
-            recursion(nums,i+1,ans);
-            int chemp = nums[i];
-            nums[i] = nums[j];
-            nums[j] = chemp;
+        for(int i = 0;i < nums.length;i++){
+            if(!visited[i]){
+            list.add(nums[i]);
+            visited[i] = true;
+            recursion(nums,list,visited);
+            list.remove(list.size() - 1);
+            visited[i] = false;
+            }
         }
     }
     public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>> ans = new ArrayList<>();
-        recursion(nums, 0, ans);
+        ans = new ArrayList<>();
+        boolean visited[] = new boolean[nums.length];
+        recursion(nums,new ArrayList<>(),visited);
         return ans;
     }
 }
