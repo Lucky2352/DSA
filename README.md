@@ -84,6 +84,7 @@ Each folder contains the Java solution file for that specific problem, along wit
 | 207 | Course Schedule | [`207-course-schedule`](./207-course-schedule) |
 | 210 | Course Schedule Ii | [`210-course-schedule-ii`](./210-course-schedule-ii) |
 | 215 | Kth Largest Element In An Array | [`215-kth-largest-element-in-an-array`](./215-kth-largest-element-in-an-array) |
+| 216 | Combination Sum Iii | [`216-combination-sum-iii`](./216-combination-sum-iii) |
 | 220 | Contains Duplicate Iii | [`220-contains-duplicate-iii`](./220-contains-duplicate-iii) |
 | 222 | Count Complete Tree Nodes | [`222-count-complete-tree-nodes`](./222-count-complete-tree-nodes) |
 | 223 | Rectangle Area | [`223-rectangle-area`](./223-rectangle-area) |
