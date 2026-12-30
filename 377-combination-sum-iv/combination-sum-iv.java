@@ -12,8 +12,8 @@ class Solution {
         return dp[i][target] = left + right;
     }
     public int combinationSum4(int[] nums, int target) {
-        int[][] dp = new int[1001][1001];
-        for(int i = 0; i < 1001; i++) {
+        int[][] dp = new int[nums.length][target + 1];
+        for(int i = 0; i < nums.length; i++) {
             Arrays.fill(dp[i], -1);
         }
         return recursion(0, nums, dp, target);
