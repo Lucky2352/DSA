@@ -152,6 +152,7 @@ Each folder contains the Java solution file for that specific problem, along wit
 | 753 | Open The Lock | [`753-open-the-lock`](./753-open-the-lock) |
 | 783 | Search In A Binary Search Tree | [`783-search-in-a-binary-search-tree`](./783-search-in-a-binary-search-tree) |
 | 784 | Insert Into A Binary Search Tree | [`784-insert-into-a-binary-search-tree`](./784-insert-into-a-binary-search-tree) |
+| 800 | Letter Case Permutation | [`800-letter-case-permutation`](./800-letter-case-permutation) |
 | 801 | Is Graph Bipartite | [`801-is-graph-bipartite`](./801-is-graph-bipartite) |
 | 803 | Cheapest Flights Within K Stops | [`803-cheapest-flights-within-k-stops`](./803-cheapest-flights-within-k-stops) |
 | 813 | All Paths From Source To Target | [`813-all-paths-from-source-to-target`](./813-all-paths-from-source-to-target) |
