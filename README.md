@@ -96,6 +96,7 @@ Each folder contains the Java solution file for that specific problem, along wit
 | 236 | Lowest Common Ancestor Of A Binary Tree | [`236-lowest-common-ancestor-of-a-binary-tree`](./236-lowest-common-ancestor-of-a-binary-tree) |
 | 239 | Sliding Window Maximum | [`239-sliding-window-maximum`](./239-sliding-window-maximum) |
 | 257 | Binary Tree Paths | [`257-binary-tree-paths`](./257-binary-tree-paths) |
+| 278 | First Bad Version | [`278-first-bad-version`](./278-first-bad-version) |
 | 279 | Perfect Squares | [`279-perfect-squares`](./279-perfect-squares) |
 | 282 | Expression Add Operators | [`282-expression-add-operators`](./282-expression-add-operators) |
 | 297 | Serialize And Deserialize Binary Tree | [`297-serialize-and-deserialize-binary-tree`](./297-serialize-and-deserialize-binary-tree) |
