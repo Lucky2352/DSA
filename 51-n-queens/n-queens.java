@@ -51,9 +51,7 @@ class Solution {
     public List<List<String>> solveNQueens(int n) {
         char board[][] = new char[n][n];
         for(int i = 0;i<n;i++){
-            for(int j = 0;j<n;j++){
-                board[i][j] = '.';
-            }
+            Arrays.fill(board[i],'.');
         }
         List<List<String>> ans = new ArrayList<>();
         recursion(n,board,ans,0);
