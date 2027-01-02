@@ -1,18 +1,22 @@
 class Solution {
     public int secondHighest(String s) {
-        Set<Integer> set = new HashSet<>();
-        for(char ch : s.toCharArray()){
-            if(Character.isDigit(ch)){
-                set.add(ch - '0');
+        int highest = -1;
+        int secondhighest = -1;
+        for (char ch : s.toCharArray()) {
+            char let = (char) (ch - 'a');
+            if (ch >= 'a' && ch <= 'z') {
+                continue;
+            }
+            int dig = ch - '0';
+            if (dig > highest) {
+                secondhighest = highest;
+                highest = dig;
+            } else if (dig == highest) {
+
+            } else if (dig > secondhighest) {
+                secondhighest = dig;
             }
         }
-        List<Integer> list = new ArrayList<>();
-        
-        for(int i : set){
-            list.add(i);
-        }
-        Collections.sort(list);
-        if(list.size() < 2)return -1;
-        return list.get(list.size() - 2);
+        return secondhighest;
     }
 }
